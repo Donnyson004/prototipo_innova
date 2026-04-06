@@ -1,0 +1,1117 @@
+/* ========================================
+   PROGRAMACIONES - ESTILOS DEL MÓDULO
+   ======================================== */
+
+/* Header de Programaciones */
+.prog-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.prog-breadcrumb {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.prog-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.prog-view-selector {
+  padding: 10px 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 14px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.prog-view-selector:hover {
+  border-color: var(--primary-color);
+}
+
+.prog-btn-secondary,
+.prog-btn-primary {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s;
+}
+
+.prog-btn-secondary {
+  background: white;
+  border: 1px solid var(--border-color);
+  color: var(--text-dark);
+}
+
+.prog-btn-secondary:hover {
+  background: var(--bg-light);
+  border-color: var(--primary-color);
+}
+
+.prog-btn-primary {
+  background: var(--accent-green);
+  color: white;
+}
+
+.prog-btn-primary:hover {
+  background: #689F38;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(124, 179, 66, 0.3);
+}
+
+.prog-btn-icon {
+  padding: 8px;
+  background: white;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.prog-btn-icon:hover {
+  background: var(--bg-light);
+  border-color: var(--primary-color);
+}
+
+/* Layout Principal */
+.prog-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 24px;
+  height: calc(100vh - 220px);
+}
+
+/* ========================================
+   SIDEBAR
+   ======================================== */
+
+.prog-sidebar {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  overflow-y: auto;
+  height: fit-content;
+  max-height: calc(100vh - 220px);
+}
+
+.prog-section-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #6B7280;
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+}
+
+/* Filtros */
+.prog-filter-section {
+  margin-bottom: 24px;
+}
+
+.prog-filter-group {
+  margin-bottom: 16px;
+}
+
+.prog-filter-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+  display: block;
+}
+
+.prog-filter-select {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-size: 14px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.prog-filter-select:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(44, 74, 124, 0.1);
+}
+
+.prog-checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.prog-checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  padding: 4px 0;
+  transition: color 0.2s;
+}
+
+.prog-checkbox-item:hover {
+  color: var(--text-dark);
+}
+
+.prog-checkbox-item input[type="checkbox"] {
+  cursor: pointer;
+  width: 16px;
+  height: 16px;
+}
+
+/* Estadísticas Mini */
+.prog-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+  padding: 16px;
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+  border-radius: 8px;
+}
+
+.prog-stat-item {
+  text-align: center;
+}
+
+.prog-stat-value {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--primary-color);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.prog-stat-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #6B7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Técnicos */
+.prog-tech-section {
+  margin-top: 24px;
+}
+
+.prog-tech-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.prog-tech-item:hover {
+  background: var(--bg-light);
+}
+
+.prog-tech-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-color) 0%, #1e3a5f 100%);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.prog-tech-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.prog-tech-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 4px;
+}
+
+.prog-tech-status {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.prog-tech-status.available {
+  background: #D1FAE5;
+  color: #065F46;
+}
+
+.prog-tech-status.busy {
+  background: #FEF3C7;
+  color: #92400E;
+}
+
+.prog-tech-status.full {
+  background: #FEE2E2;
+  color: #991B1B;
+}
+
+.prog-tech-badge {
+  font-size: 11px;
+  color: #6B7280;
+  margin-top: 4px;
+}
+
+/* ========================================
+   CALENDARIO PRINCIPAL
+   ======================================== */
+
+.prog-calendar-main {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  overflow-y: auto;
+  height: fit-content;
+  max-height: calc(100vh - 220px);
+}
+
+.prog-calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.prog-calendar-header h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin: 0;
+}
+
+.prog-calendar-nav {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Vista Mensual */
+.prog-calendar-grid {
+  width: 100%;
+}
+
+.prog-calendar-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 1px;
+  background: var(--border-color);
+  border-radius: 8px 8px 0 0;
+  overflow: hidden;
+  margin-bottom: 1px;
+}
+
+.prog-weekday {
+  background: #F3F4F6;
+  padding: 12px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: #6B7280;
+  letter-spacing: 0.5px;
+}
+
+.prog-calendar-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 1px;
+  background: var(--border-color);
+  border-radius: 0 0 8px 8px;
+  overflow: hidden;
+}
+
+.prog-calendar-day {
+  background: white;
+  min-height: 120px;
+  padding: 8px;
+  position: relative;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.prog-calendar-day:hover {
+  background: #F0F4FF;
+}
+
+.prog-calendar-day.other-month {
+  background: #F9FAFB;
+  opacity: 0.5;
+}
+
+.prog-calendar-day.highlighted {
+  background: #FFFBEB;
+  border-bottom: 3px solid #F59E0B;
+}
+
+.prog-calendar-day.highlighted .prog-day-number {
+  background: #F59E0B;
+  color: white;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.prog-day-number {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 4px;
+}
+
+/* Eventos en el calendario */
+.prog-event {
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  margin-bottom: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+  position: relative;
+  border-left: 3px solid rgba(255,255,255,0.4);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+}
+
+.prog-event:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  filter: brightness(1.08);
+}
+
+.prog-event.blue {
+  background: linear-gradient(135deg, #3B82F6, #2563EB);
+}
+
+.prog-event.green {
+  background: linear-gradient(135deg, #10B981, #059669);
+}
+
+.prog-event.orange {
+  background: linear-gradient(135deg, #F59E0B, #D97706);
+}
+
+.prog-event.purple {
+  background: linear-gradient(135deg, #8B5CF6, #7C3AED);
+}
+
+.prog-event.cyan {
+  background: linear-gradient(135deg, #06B6D4, #0891B2);
+}
+
+.prog-event.yellow {
+  background: linear-gradient(135deg, #EAB308, #CA8A04);
+}
+
+.prog-event.gray {
+  background: linear-gradient(135deg, #6B7280, #4B5563);
+}
+
+.prog-event-title {
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 2px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.15);
+}
+
+.prog-event-time {
+  font-size: 10px;
+  opacity: 0.92;
+  font-weight: 500;
+}
+
+.prog-event-more {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--primary-color);
+  cursor: pointer;
+  padding: 2px 0;
+}
+
+.prog-event-more:hover {
+  text-decoration: underline;
+}
+
+.prog-event-icon {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  font-size: 12px;
+}
+
+/* Indicador de que un día tiene eventos (punto) */
+.prog-calendar-day.has-events .prog-day-number {
+  position: relative;
+}
+
+.prog-calendar-day.has-events .prog-day-number::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--primary-color);
+}
+
+/* ========================================
+   VISTA SEMANAL
+   ======================================== */
+
+.prog-week-view {\n  width: 100%;\n  overflow-x: auto;\n}
+
+.prog-week-timeline {\n  width: 100%;\n}
+
+.prog-week-hours {
+  border-right: 1px solid var(--border-color);
+}
+
+.prog-hour {
+  height: 60px;
+  padding: 8px;
+  font-size: 12px;
+  color: #6B7280;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.prog-week-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 1px;
+  background: var(--border-color);
+}
+
+.prog-week-day-column {
+  background: white;
+  transition: background 0.2s;
+}
+
+.prog-week-day-column.today {
+  background: #FFFBEB;
+}
+
+.prog-week-day-column.today .prog-week-day-header {
+  background: #F59E0B;
+  color: white;
+  border-bottom-color: #D97706;
+}
+
+.prog-week-day-header {
+  padding: 12px 8px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 13px;
+  border-bottom: 2px solid var(--border-color);
+  background: #F9FAFB;
+  color: var(--text-dark);
+}
+
+.prog-week-day-slots {
+  position: relative;
+  min-height: 200px;
+  padding: 8px 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Tarjetas semanales compactas */
+.prog-week-card {
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border-left: 4px solid;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.prog-week-card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.prog-week-card-blue   { border-left-color: #3B82F6; background: #EFF6FF; }
+.prog-week-card-green  { border-left-color: #10B981; background: #ECFDF5; }
+.prog-week-card-orange { border-left-color: #F59E0B; background: #FFFBEB; }
+.prog-week-card-purple { border-left-color: #8B5CF6; background: #F5F3FF; }
+.prog-week-card-cyan   { border-left-color: #06B6D4; background: #ECFEFF; }
+.prog-week-card-yellow { border-left-color: #EAB308; background: #FEFCE8; }
+.prog-week-card-gray   { border-left-color: #6B7280; background: #F9FAFB; }
+
+.prog-week-card-title {
+  font-weight: 700;
+  font-size: 12px;
+  color: var(--text-dark);
+  margin-bottom: 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.prog-week-card-time,
+.prog-week-card-tech {
+  font-size: 11px;
+  color: #6B7280;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 2px;
+}
+
+.prog-week-card-badge {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 10px;
+  margin-top: 4px;
+}
+
+.prog-week-card-blue .prog-week-card-badge   { background: #DBEAFE; color: #1E40AF; }
+.prog-week-card-green .prog-week-card-badge  { background: #D1FAE5; color: #065F46; }
+.prog-week-card-orange .prog-week-card-badge { background: #FEF3C7; color: #92400E; }
+.prog-week-card-purple .prog-week-card-badge { background: #EDE9FE; color: #5B21B6; }
+.prog-week-card-cyan .prog-week-card-badge   { background: #CFFAFE; color: #155E75; }
+.prog-week-card-yellow .prog-week-card-badge { background: #FEF9C3; color: #854D0E; }
+.prog-week-card-gray .prog-week-card-badge   { background: #F3F4F6; color: #374151; }
+
+.prog-week-empty {
+  padding: 20px 8px;
+  color: #D1D5DB;
+  font-size: 12px;
+  text-align: center;
+  font-style: italic;
+}
+
+/* ========================================
+   VISTA DIARIA
+   ======================================== */
+
+.prog-day-view {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.prog-day-timeline {
+  background: white;
+}
+
+.prog-day-services {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.prog-day-service-card {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 20px;
+  padding: 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.25s;
+  border-left: 4px solid var(--primary-color);
+}
+
+.prog-day-service-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  border-color: var(--primary-color);
+  transform: translateY(-2px);
+}
+
+.prog-day-service-time {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.prog-time-badge {
+  background: var(--primary-color);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.prog-time-line {
+  width: 2px;
+  flex: 1;
+  background: linear-gradient(to bottom, var(--primary-color) 0%, transparent 100%);
+  min-height: 40px;
+}
+
+.prog-day-service-content {
+  flex: 1;
+}
+
+.prog-day-service-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 12px;
+}
+
+.prog-day-service-header h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin: 0;
+}
+
+.prog-status-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.prog-status-badge.Programado {
+  background: #DBEAFE;
+  color: #1E40AF;
+}
+
+.prog-status-badge.Confirmado {
+  background: #D1FAE5;
+  color: #065F46;
+}
+
+.prog-status-badge.En.Camino {
+  background: #CFFAFE;
+  color: #155E75;
+}
+
+.prog-status-badge.En.Ejecución {
+  background: #FEF3C7;
+  color: #92400E;
+}
+
+.prog-status-badge.Realizado {
+  background: #EDE9FE;
+  color: #5B21B6;
+}
+
+.prog-status-badge.Reprogramado {
+  background: #FEF9C3;
+  color: #854D0E;
+}
+
+.prog-status-badge.Cancelado {
+  background: #F3F4F6;
+  color: #374151;
+}
+
+.prog-day-service-details {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.prog-no-services {
+  text-align: center;
+  padding: 60px 20px;
+  color: #9CA3AF;
+  font-size: 16px;
+}
+
+/* ========================================
+   MODALES
+   ======================================== */
+
+.prog-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.prog-modal-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(2px);
+}
+
+.prog-modal-content {
+  position: relative;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  max-height: 90vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  animation: modalSlideIn 0.3s ease;
+}
+
+.prog-modal-large {
+  width: 90%;
+  max-width: 1000px;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.prog-modal-header {
+  padding: 24px;
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #f0f9ff 0%, white 100%);
+}
+
+.prog-modal-header h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin: 0;
+}
+
+.prog-modal-close {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: white;
+  border-radius: 6px;
+  font-size: 24px;
+  color: #6B7280;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.prog-modal-close:hover {
+  background: #F3F4F6;
+  color: var(--text-dark);
+}
+
+.prog-modal-body {
+  padding: 24px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.prog-modal-footer {
+  padding: 20px 24px;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  background: #F9FAFB;
+}
+
+/* ========================================
+   FORMULARIOS
+   ======================================== */
+
+.prog-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.prog-form-section {
+  padding: 20px;
+  background: #F9FAFB;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+}
+
+.prog-form-section-full {
+  grid-column: 1 / -1;
+}
+
+.prog-form-section-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--primary-color);
+}
+
+.prog-form-group {
+  margin-bottom: 16px;
+}
+
+.prog-form-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.prog-form-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.prog-required {
+  color: #EF4444;
+  margin-left: 2px;
+}
+
+.prog-form-control {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 14px;
+  background: white;
+  transition: all 0.2s;
+}
+
+.prog-form-control:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(44, 74, 124, 0.1);
+}
+
+.prog-form-control::placeholder {
+  color: #9CA3AF;
+}
+
+textarea.prog-form-control {
+  resize: vertical;
+  font-family: inherit;
+}
+
+.prog-form-help {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  color: #6B7280;
+}
+
+/* ========================================
+   ESTILOS PARA MODAL DE DETALLE
+   ======================================== */
+
+.prog-detalle-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.prog-detalle-section {
+  padding: 20px;
+  background: #F9FAFB;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+}
+
+.prog-detalle-section-full {
+  grid-column: 1 / -1;
+}
+
+.prog-detalle-section-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--primary-color);
+}
+
+.prog-detalle-row {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.prog-detalle-row:last-child {
+  border-bottom: none;
+}
+
+.prog-detalle-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #6B7280;
+}
+
+.prog-detalle-value {
+  font-size: 14px;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+.prog-detalle-observaciones {
+  padding: 16px;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  min-height: 60px;
+}
+
+/* Botones de acción en modales */
+.prog-btn-danger {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s;
+  background: #EF4444;
+  color: white;
+}
+
+.prog-btn-danger:hover {
+  background: #DC2626;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(239, 68, 68, 0.3);
+}
+
+.prog-btn-warning {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s;
+  background: #F59E0B;
+  color: white;
+}
+
+.prog-btn-warning:hover {
+  background: #D97706;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(245, 158, 11, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .prog-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .prog-sidebar {
+    max-height: none;
+  }
+
+  .prog-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .prog-page-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .prog-actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .prog-calendar-days {
+    font-size: 12px;
+  }
+
+  .prog-calendar-day {
+    min-height: 80px;
+    padding: 4px;
+  }
+
+  .prog-event {
+    padding: 4px 6px;
+  }
+
+  .prog-event-title {
+    font-size: 10px;
+  }
+
+  .prog-day-service-card {
+    grid-template-columns: 1fr;
+  }
+
+  .prog-form-row {
+    grid-template-columns: 1fr;
+  }
+}
